@@ -1,0 +1,5 @@
+{
+  "name": "撞审数据生成",
+  "description": "A synthetic data generation tool for model training. Upload existing samples to generate realistic product titles and high-quality images using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
